@@ -21,6 +21,10 @@ Download the zip from Releases, unpack it into a folder you can write to and run
 
 Розпакуйте zip у звичайну папку, наприклад `D:\Games\tlumach-overlay`, але не в `Program Files`: програма зберігає поруч із собою налаштування й дані. Запустіть `ovl-app.exe`. Файл `overlay-follower.exe` має лежати поруч із ним.
 
+## Знайшли баг?
+
+Пишіть у Discord: https://discord.gg/NGDRRxewhd
+
 ---
 
 ## Requirements
@@ -37,3 +41,7 @@ Download the zip from Releases, unpack it into a folder you can write to and run
 ## Install
 
 Unpack the zip into a normal folder, for example `D:\Games\tlumach-overlay`, not `Program Files`: the app keeps its settings and data next to itself. Run `ovl-app.exe`. Keep `overlay-follower.exe` next to it.
+
+## Found a bug?
+
+Write to us on Discord: https://discord.gg/NGDRRxewhd
