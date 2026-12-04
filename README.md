@@ -4,7 +4,8 @@ This repository holds only the releases of tlumach-overlay, a screen translator 
 (English to Ukrainian) for Wuthering Waves and Zenless Zone Zero.
 
 Download the zip from Releases, unpack it into a folder you can write to and run
-`ovl-app.exe`. The app downloads its translation data and later versions by itself.
+`ovl-app.exe`. The app downloads its translation data and later versions by itself; each can
+be turned off in the settings.
 
 ## Що потрібно
 
@@ -20,6 +21,10 @@ Download the zip from Releases, unpack it into a folder you can write to and run
 ## Встановлення
 
 Розпакуйте zip у звичайну папку, наприклад `D:\Games\tlumach-overlay`, але не в `Program Files`: програма зберігає поруч із собою налаштування й дані. Запустіть `ovl-app.exe`. Файл `overlay-follower.exe` має лежати поруч із ним.
+
+## Оновлення
+
+Програма сама завантажує у фоні нові переклади й нові версії. Нова версія ставиться, коли програма закривається або запускається, ніколи посеред гри. Кожне можна вимкнути окремо: Налаштування → «Загальне» → «Оновлення» → «Оновлювати переклади» / «Оновлювати програму». Пункт «Перевірити оновлення» в меню трею перевіряє одразу.
 
 ## Знайшли баг?
 
@@ -41,6 +46,10 @@ Download the zip from Releases, unpack it into a folder you can write to and run
 ## Install
 
 Unpack the zip into a normal folder, for example `D:\Games\tlumach-overlay`, not `Program Files`: the app keeps its settings and data next to itself. Run `ovl-app.exe`. Keep `overlay-follower.exe` next to it.
+
+## Updates
+
+The app downloads new translations and new versions in the background. A new version goes in when the app closes or starts, never in the middle of a game. Each can be turned off on its own: Settings → «Загальне» (general) → «Оновлення» → «Оновлювати переклади» (translations) / «Оновлювати програму» (the app). The tray menu's «Перевірити оновлення» checks at once.
 
 ## Found a bug?
 
